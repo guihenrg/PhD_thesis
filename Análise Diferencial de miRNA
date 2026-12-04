@@ -13,7 +13,7 @@ library(pheatmap)
 setwd("")
 
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@ Workflow for RNA sequencin data analysis @
+@ Workflow for RNA sequencing data analysis @
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 
 @workingdir <- "Size_Factor_Estimation"
